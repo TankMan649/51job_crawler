@@ -1,0 +1,16 @@
+# Core web scraping dependencies
+selenium>=4.15.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Data handling
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Tor integration
+requests[socks]>=2.31.0
+PySocks>=1.7.1
+# stem>=1.8.2  # Optional - for automatic IP rotation (install manually if needed)
+
+# Utilities
+python-dotenv>=1.0.0
